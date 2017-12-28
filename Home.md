@@ -18,54 +18,60 @@
 ### Linguagem:
 
 1. Java
-* Justificativa:
+* Justificativa: Compatibilidade com o Play Framework, também é uma das linguagens que mais domino e a própria é utilizada por vocês até onde sei.
 
 ### Restful APIs
 
 1. Play! Framework
-* Justificativa:
+* Justificativa: Trabalho com o Play Framework faz algum tempo e acho incrível a flexibilidade dele, me atraiu bastante quando comecei a estudar Scala. O Play! me possibilita programar de forma assíncrona (o Play tem seu core assíncrono), é um framework "não-bloqueante" o que funciona como uma luva para arquitetura em micro serviços, nesse caso a interoperabilidade com Java também ajudou na escolha. Todos os benchmarks de velocidade, tem um bom suporte para tratamento de erros, tem ótimo suporte para web sockets dentre outros fatores...
 
 ### Injeção de Dependências:
 
 1. Guice (DI)
-* Justificativa:
+* Justificativa: Feito pela Google, sintaxe fácil e já utilizei várias vezes. 
 
 ### Autenticação:
 
 1. JWT (Java Web Tokens)
-* Justificativa:
+* Justificativa: Padrão quando se fala em autenticação em micro serviços. Mesmo não tendo isolado o servidor de autenticação como recomendam as melhores práticas para arquitetura REST, utilizei da forma mais simples como foi sugerido.
 
 ### Programação Reativa
 
 1. RxJava (ReactiveX)
-* Justificativa:
+* Justificativa: Foi essencial para trabalhar com as requisições e escutar os canais que passavam pelo broker MQTT. Sou apaixonado por expressões lambda e a possibilidade que elas dão.. 
 
 ### Banco de dados:
 
 1. MyBatis (ORM)
-* Justificativa:
+* Justificativa: Mesmo percebendo agora que NÃO utilizei o Apache Ignite, a escolha pelo ORM MyBatis foi proposital, pois ele de seus mapeamentos serem SUPER simples de fazer, existe um projeto de integração com o Apache Ignite que é o [MyBatis Ignite](http://www.mybatis.org/ignite-cache/index.html), vou tentar utilizá-la depois;
+
 1. MySQL
-* Justificativa:
+* Justificativa: Pela interoperabilidade com o MyBatis e pelo simples fato de já ter instalado na minha máquina, gostaria de utilizar um banco NoSQL nesse case, porém o tempo apertou.
 
 ### Fron-end
 
 1. AngularJS 4
-* Justificativa:
+* Justificativa: Escolhi pela fluência que já possuo no framework e na facilidade e produtividade que o mesmo proporciona.
+
 1. TypeScript
-* Justificativa:
+* Justificativa: Interoperabilidade com AngularJS, apenas pelo padrão mesmo.
+
 1. RxJS (ReactiveX)
-* Justificativa:
+* Justificativa: Mesma justificativa de utilizar o RxJava.
+
 1. Ng-Idle
-* Justificativa:
+* Justificativa: Atender o requisito onde o usuário não interage, monitorando se ele interagiu com o sistema nos últimos dois minutos;
+
 1. Ng-KeepAlive
-* Justificativa:
+* Justificativa: Atender o requisito que intercepta possíveis problemas de comunicação, enviando os pings do client para o server.
 
 ### Infraestrutura
 
 ### Broker MQTT (Realtime):
 
 1. RabbitMQ (MQTT)
-* Justificativa:
+* Justificativa: Realizar a atualização do painel de restaurantes on/off/indisponiveis de forma REALTIME, onde as requisições via MQTT são bem mais leves que a HTTP, sem sobrecarregar o servidor de APIs com o auxílio da gerencia do broker.
+
 1. Paho MQTT Client
-* Justificativa:
+* Justificativa: Cliente mais utilizado no mercado. Possui várias features que facilitam bastante o trabalho.
 
