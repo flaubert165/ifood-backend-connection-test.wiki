@@ -4,8 +4,7 @@
 
 ## No IntelliJ acesse:
 
-1. Ao baixar o código, com o IntelliJ instalado;
-1. Importe o projeto via IntelliJ;
+1. Ao baixar o código, com o IntelliJ instalado importe o projeto;
 1. Acesse Menu "Run" > "Edit Configurations" > "Add New Configuration";
 1. Escolha uma aplicação do tipo  "Play2 App";
 1. Basta renomear a configuração e na opção "Play2 Module" escolher o "ifood-backend-connection-test";
