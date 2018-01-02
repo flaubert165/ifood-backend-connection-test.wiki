@@ -79,6 +79,8 @@
 **Considerações do Front-end**
 * Idle/KeepAliveService: Criei o monitoramento de pings e eventos para saber se o usuário interagiu com o sistema nos últimos dois minutos, porém fiz isso de uma forma não adequada por falta de tempo, coloquei o mesmo código em cada componente. Em um outro cenário eu criaria um serviço isolado e reutilizaria o mesmo no appComponent.
 
+* confections/queries: Nomeclatura que uso para organizar a estrutura de meu projeto. Confections = Componentes de criação e atualização de entidades. Queries = Geralmente componentes de listagem e filtragem de registros.
+
 ### Infraestrutura
 
 ### Broker MQTT (Realtime):
