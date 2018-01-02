@@ -11,7 +11,7 @@
 1. Clique em "OK" para salvar e sair;
 1. Para executar com as configurações recém parametrizadas, acesse o Menu "Run" > "Run...", selecione a configuração em questão e o suas APIs serão inicializadas.
 
-**OBS: Para o banco de dados, disponibilizei o script do o schema e tabelas em: [flaubert165/ifood-backend-connection-test/tree/master/database](https://github.com/flaubert165/ifood-backend-connection-test/tree/master/database).**
+**OBS: Para o banco de dados, disponibilizei o script do schema e tabelas em: [flaubert165/ifood-backend-connection-test/tree/master/database](https://github.com/flaubert165/ifood-backend-connection-test/tree/master/database).**
 
 ### Tecnologias Utilizadas:
 
@@ -74,7 +74,7 @@
 1. MySQL
 * Justificativa: Pela interoperabilidade com o MyBatis e pelo simples fato de já ter instalado na minha máquina, gostaria de utilizar um banco NoSQL nesse case, porém o tempo apertou.
 
-**OBS: Para o banco de dados, disponibilizei o script do o schema e tabelas em: [flaubert165/ifood-backend-connection-test/tree/master/database](https://github.com/flaubert165/ifood-backend-connection-test/tree/master/database).**
+**OBS: Para o banco de dados, disponibilizei o script do schema e tabelas em: [flaubert165/ifood-backend-connection-test/tree/master/database](https://github.com/flaubert165/ifood-backend-connection-test/tree/master/database).**
 
 ### Front-end
 
