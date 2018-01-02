@@ -45,7 +45,7 @@
 **Considerações do Back-end**
 * KeepAlive no servidor: Tanto no client quanto nas APIs foram configuradas para todas as suas requisições/respostas sejam keep-alive, com o timeout de 2 minutos, conforme requisito, porém não implantei uma task que monitorasse o ping do servidor para o client, apenas o contrário.
 
-* Scheduler para atualizar o Status dinamicamente: Conforme requisito, todos os restaurantes podem agendar indisponibilidade e para atender isso, deveria ter implantado uma task que verificasse a cada x minutos se algum de seus restaurantes havia entrado no horário agendado para atualizar seu status, só após verificação e análise constatei também que deixei de implantar tal funcionalidade. Os status apenas são alterados a cada consulta ou em caso de timeout (idle/keep-alive);
+* Scheduler para atualizar o Status dinamicamente: Conforme requisito, todos os restaurantes podem agendar indisponibilidade e para atender isso, deveria ter implantado uma task que verificasse a cada x minutos se algum de seus restaurantes havia entrado no horário agendado para atualizar seu status, só após verificação e análise constatei também que deixei de implantar tal funcionalidade. Os status apenas são alterados a cada consulta (no caso de refresh na página ou primeiro acesso) ou em caso de timeout (idle/keep-alive) via broker;
 
 * DDD/TDD: Utilizo TDD em meu desenvolvimento, porém pelo tempo apertado deixei acabei deixando o TDD de lado e perdendo um pouco dos princípios do DDD conforme análise que fiz agora.
 
