@@ -42,6 +42,13 @@
 1. RxJava (ReactiveX)
 * Justificativa: Foi essencial para trabalhar com as requisições e escutar os canais que passavam pelo broker MQTT. Sou apaixonado por expressões lambda e a possibilidade que elas dão.. 
 
+**Considerações do Back-end**
+* KeepAlive no servidor: Tanto no client quanto nas APIs foram configuradas para todas as suas requisições/respostas sejam keep-alive, com o timeout de 2 minutos, conforme requisito, porém não implantei uma task que monitorasse o ping do servidor para o client, apenas o contrário.
+
+* Scheduler para atualizar o Status dinamicamente: Conforme requisito, todos os restaurantes podem agendar indisponibilidade e para atender isso, deveria ter implantado uma task que verificasse a cada x minutos se algum de seus restaurantes havia entrado no horário agendado para atualizar seu status, só após verificação e análise constatei também que deixei de implantar tal funcionalidade. Os status apenas são alterados a cada consulta ou em caso de timeout (idle/keep-alive);
+
+* DDD/TDD: Utilizo TDD em meu desenvolvimento, porém pelo tempo apertado deixei acabei deixando o TDD de lado e perdendo um pouco dos princípios do DDD conforme análise que fiz agora.
+
 ### Banco de dados:
 
 1. MyBatis (ORM)
@@ -50,7 +57,7 @@
 1. MySQL
 * Justificativa: Pela interoperabilidade com o MyBatis e pelo simples fato de já ter instalado na minha máquina, gostaria de utilizar um banco NoSQL nesse case, porém o tempo apertou.
 
-### Fron-end
+### Front-end
 
 1. AngularJS 4
 * Justificativa: Escolhi pela fluência que já possuo no framework e na facilidade e produtividade que o mesmo proporciona.
@@ -65,7 +72,12 @@
 * Justificativa: Atender o requisito onde o usuário não interage, monitorando se ele interagiu com o sistema nos últimos dois minutos;
 
 1. Ng-KeepAlive
-* Justificativa: Atender o requisito que intercepta possíveis problemas de comunicação, enviando os pings do client para o server.
+* Justificativa: Atender o requisito que intercepta possíveis problemas de comunicação, enviando os pings do client para o server. 
+
+**PS: Deveria ter implantado um recurso similar no backend, através de um scheduler para maior confiabilidade, porém o tempo apertou e resolvi apenas implementar via client.**
+
+**Considerações do Front-end**
+* Idle/KeepAliveService: Criei o monitoramento de pings e eventos para saber se o usuário interagiu com o sistema nos últimos dois minutos, porém fiz isso de uma forma não adequada por falta de tempo, coloquei o mesmo código em cada componente. Em um outro cenário eu criaria um serviço isolado e reutilizaria o mesmo no appComponent.
 
 ### Infraestrutura
 
