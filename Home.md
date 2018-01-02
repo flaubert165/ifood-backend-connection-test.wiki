@@ -76,3 +76,9 @@ PS: Poderia ter utilizado mais segurança na configuração do broker utilizando
 1. Paho MQTT Client
 * Justificativa: Cliente mais utilizado no mercado. Possui várias features que facilitam bastante o trabalho.
 
+## RESUMO DA SOLUÇÃO
+
+1. Criei uma tela de Login;
+1. Tela Home (com duas sessões);
+* Sessão do Restaurante - Onde o restaurante pode cadastrar/deletar agendamentos de indisponibilidade;
+* Sessão Gerencial - Onde são listados todos os usuário, seus status e quantidade de tempo que passaram offline (são ranqueados pelo tempo offline acumulado do que possui menos tempo offline para o que possui mais tempo offline. Quem possui menos tempo encabeça a lista e quem possui mais tempo offline fica no final da lista). Os na medida em que os usuário fazem login/logout ficam on/off, o status vai sendo alterado em realtime através de mensagens trocadas pelo broker, sem necessidade de uma nova requisição ou de refresh na página;
