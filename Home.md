@@ -105,7 +105,7 @@
 ### Broker MQTT (Realtime):
 
 1. RabbitMQ (MQTT)
-* Justificativa: Realizar a atualização do painel de restaurantes on/off/indisponiveis de forma REALTIME, onde as requisições via MQTT são bem mais leves que a HTTP, sem sobrecarregar o servidor de APIs com o auxílio da gerencia do broker. Também utilizei para criar um canal que escuta requisições para realizar o logout do usuário, caso receba timeout (idle/keepalive). 
+* Justificativa: Realizar a atualização do painel de restaurantes on/off/indisponiveis de forma REALTIME, onde as requisições via MQTT são bem mais leves que a HTTP, sem sobrecarregar o servidor de APIs com o auxílio da gerencia do broker e também para atender redes de largura da banda limitada e de alta latência que é o caso de nossa telefonia móvel, caso um client mobile precise acessar essas apis e ter o status e atualizações realtime dos restaurantes. Também utilizei para criar um canal que escuta requisições para realizar o logout do usuário, caso receba timeout (idle/keepalive). 
 
 **PS: Poderia ter utilizado mais segurança na configuração do broker utilizando usuário e senha, mas fiz da forma mais simples possível. Também poderia ter utilizado em vários outros pontos da aplicação para melhoria de fluxo, mas como foi proposta, fiz tudo da forma mais simples possível.**
 
