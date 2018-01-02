@@ -73,7 +73,8 @@
 
 1. RabbitMQ (MQTT)
 * Justificativa: Realizar a atualização do painel de restaurantes on/off/indisponiveis de forma REALTIME, onde as requisições via MQTT são bem mais leves que a HTTP, sem sobrecarregar o servidor de APIs com o auxílio da gerencia do broker. Também utilizei para criar um canal que escuta requisições para realizar o logout do usuário, caso receba timeout (idle/keepalive). 
-PS: Poderia ter utilizado mais segurança na configuração do broker utilizando usuário e senha, mas fiz da forma mais simples possível.
+
+**PS: Poderia ter utilizado mais segurança na configuração do broker utilizando usuário e senha, mas fiz da forma mais simples possível. Também poderia ter utilizado em vários outros pontos da aplicação para melhoria de fluxo, mas como foi proposta, fiz tudo da forma mais simples possível.**
 
 1. Paho MQTT Client
 * Justificativa: Cliente mais utilizado no mercado. Possui várias features que facilitam bastante o trabalho.
