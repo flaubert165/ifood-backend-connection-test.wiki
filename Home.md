@@ -25,7 +25,7 @@
 * **domain.dto.output**: Onde estão os DTOs/ de saída (respostas); 
 * **domain.enums**: Onde estão os Enums;
 * **exceptions**: Onde estão as exceptions customizadas;
-* **infrastructure**: Componentes de mais baixo nível, por exemplo, minha classe de conexão com o banco de dados e o MqttService, que gerencia todo o fluxo do paho mqtt client;
+* **infrastructure**: Componentes de mais baixo nível, por exemplo, minha classe de conexão com o banco de dados e o MqttService, que gerencia todo o fluxo do paho mqtt client e distribuo essas funcionalidades para o resto do sistema;
 * **infrastructure.repositories**: Onde estão os repositórios (contratos/interfaces) e o módulo da camada de persistência, onde injeto minhas dependências;
 * **presentation**: Todo o fluxo de apresentação está nessa pasta (controllers e seus actions) e o módulo da camada de apresentação, onde injeto minhas dependências;
 * **presentation.controllers**: Onde estão os controllers/actions de cada rota;
