@@ -19,20 +19,20 @@
 
 ### ARQUITETURA/CAMADAS:
 
-* Business: Onde estão organizados os serviços (regras de negócio) da minha aplicação;
-* Domain/Entities: Onde estão as entidades de domínio da minha aplicação;
-* Domain/Dto/Input: Onde estão os DTOs/ de entrada (requisições);
-* Domain/Dto/Output: Onde estão os DTOs/ de saída (respostas); 
-* Domain/Enums: Onde estão os Enums;
-* Exceptions: Onde estão as exceptions customizadas;
-* Infrastructure: Componentes de mais baixo nível, por exemplo, minha classe de conexão com o banco de dados;
-* Infrastructure/Repositories: Onde estão os repositórios (contratos/interfaces) e o módulo da camada de persistência, onde injeto minhas dependências;
-* Presentation: Todo o fluxo de apresentação está nessa pasta (controllers e seus actions) e o módulo da camada de apresentação, onde injeto minhas dependências;
-* Presentation/Controller: Onde estão os controllers/actions de cada rota;
-* Presentation/Filters: Onde está a classe que faz a configuração do CORS;
-* Utils: Onde estão classes/helpers que são úteis a todas as camadas do sistemas;
-* Conf: Onde estão meus arquivos de configuração da aplicação (application.conf) e documentação rotas das minhas APIs(routes) e arquivos de internacionalização de mensagens (messages.properties);
-* Conf/Infrastructure/Repositores: Onde estão Arquivos XML de mapeamento do MyBatis (ORM);
+* business: Onde estão organizados os serviços (regras de negócio) da minha aplicação;
+* domain.entities: Onde estão as entidades de domínio da minha aplicação;
+* domain.dto.input: Onde estão os DTOs/ de entrada (requisições);
+* domain.dto.output: Onde estão os DTOs/ de saída (respostas); 
+* domain.enums: Onde estão os Enums;
+* exceptions: Onde estão as exceptions customizadas;
+* infrastructure: Componentes de mais baixo nível, por exemplo, minha classe de conexão com o banco de dados;
+* infrastructure.repositories: Onde estão os repositórios (contratos/interfaces) e o módulo da camada de persistência, onde injeto minhas dependências;
+* presentation: Todo o fluxo de apresentação está nessa pasta (controllers e seus actions) e o módulo da camada de apresentação, onde injeto minhas dependências;
+* presentation.controllers: Onde estão os controllers/actions de cada rota;
+* presentation.filters: Onde está a classe que faz a configuração do CORS;
+* utils: Onde estão classes/helpers que são úteis a todas as camadas do sistemas;
+* conf: Onde estão meus arquivos de configuração da aplicação (application.conf) e documentação rotas das minhas APIs(routes) e arquivos de internacionalização de mensagens (messages.properties);
+* conf.infrastructure.repositories: Onde estão Arquivos XML de mapeamento do MyBatis (ORM);
 
 ### Linguagem:
 
