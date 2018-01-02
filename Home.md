@@ -119,7 +119,7 @@
 
 1. Tela Home (com duas sessões);
 
-* Sessão do Restaurante - Redireciona para a tela de listagem de agendamentos, onde o gestor do restaurante pode cadastrar/deletar agendamentos de indisponibilidade;
+* Sessão do Restaurante - Redireciona para a tela de listagem de agendamentos (histórico), onde o gestor do restaurante pode cadastrar/deletar agendamentos de indisponibilidade;
 
 * Sessão Gerencial - Redireciona para a tela onde são listados todos os usuário, seus status e quantidade de tempo que passaram offline (são ranqueados pelo tempo offline acumulado do que possui menos tempo offline para o que possui mais tempo offline. Quem possui menos tempo encabeça a lista e quem possui mais tempo offline fica no final da lista). Os na medida em que os usuário fazem login/logout ficam on/off, o status vai sendo alterado em realtime através de mensagens trocadas pelo broker, sem necessidade de uma nova requisição ou de refresh na página;
 
