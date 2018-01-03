@@ -44,6 +44,8 @@
 1. Play! Framework
 * Justificativa: Trabalho com o Play Framework faz algum tempo e acho incrível a flexibilidade dele, me atraiu bastante quando comecei a estudar Scala. O Play! me possibilita programar de forma assíncrona (o Play tem seu core assíncrono), é um framework "não-bloqueante" o que funciona como uma luva para arquitetura em micro serviços, nesse caso a interoperabilidade com Java também ajudou na escolha. Todos os benchmarks de velocidade, tem um bom suporte para tratamento de erros, tem ótimo suporte para web sockets dentre outros fatores...
 
+Ressalva: Para melhorar ainda mais a perfomance das minhas APIs, pensei unir o [grpc](https://grpc.io/docs/quickstart/java.html) ao Play!,mas preferi não adicionar para não comprometer o tempo.
+
 ### Injeção de Dependências:
 
 1. Guice (DI)
