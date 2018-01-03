@@ -81,7 +81,7 @@
 ### Front-end
 
 1. AngularJS 4
-* Justificativa: Escolhi pela fluência que já possuo no framework e na facilidade e produtividade que o mesmo proporciona.
+* Justificativa: Escolhi pela fluência que já possuo no framework, reatividade (toda a interface do angular é feita através de Observables), na facilidade e produtividade que o mesmo proporciona.
 
 1. TypeScript
 * Justificativa: Interoperabilidade com AngularJS, apenas pelo padrão mesmo.
