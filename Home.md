@@ -62,7 +62,7 @@
 * Justificativa: Foi essencial para trabalhar com as requisições e escutar os canais que passavam pelo broker MQTT. Sou apaixonado por expressões lambda e a possibilidade que elas dão.. 
 
 **Considerações do Back-end**
-* KeepAlive no servidor: Tanto no client quanto nas APIs foram configuradas para todas as suas requisições/respostas sejam keep-alive, com o timeout de 2 minutos, conforme requisito, porém não implantei uma task que monitorasse o ping do servidor para o client, apenas o contrário. Poderia também ter usado o KeepAlive Manager do [gRPC](https://grpc.io/docs/quickstart/java.html) da Google.
+* KeepAlive no servidor: Tanto no client quanto nas APIs foram configuradas para todas as suas requisições/respostas sejam keep-alive, com o timeout de 2 minutos, conforme requisito, porém não implantei uma task que monitorasse o ping do servidor para o client, apenas o contrário. Poderia também ter usado o [KeepAliveManager.java](https://github.com/grpc/grpc-java/blob/master/core/src/main/java/io/grpc/internal/KeepAliveManager.java) do [gRPC](https://grpc.io/docs/quickstart/java.html) da Google.
 
 * Scheduler para atualizar o Status dinamicamente: Conforme requisito, todos os restaurantes podem agendar indisponibilidade e para atender isso, deveria ter implantado uma task que verificasse a cada x minutos se algum de seus restaurantes havia entrado no horário agendado para atualizar seu status, só após verificação e análise constatei também que deixei de implantar tal funcionalidade. Os status apenas são alterados a cada consulta (no caso de refresh na página ou primeiro acesso) ou em caso de timeout (idle/keep-alive) via broker;
 
