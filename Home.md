@@ -21,8 +21,8 @@
 
 * **business**: Onde estão organizados os serviços (regras de negócio) da minha aplicação;
 * **domain.entities**: Onde estão as entidades de domínio da minha aplicação;
-* **domain.dto.input**: Onde estão os DTOs/ de entrada (requisições);
-* **domain.dto.output**: Onde estão os DTOs/ de saída (respostas); 
+* **domain.dto.input**: Onde estão os DTOs(Data Transfer Objects) de entrada (requisições);
+* **domain.dto.output**: Onde estão os DTOs(Data Transfer Objects) de saída (respostas); 
 * **domain.enums**: Onde estão os Enums;
 * **exceptions**: Onde estão as exceptions customizadas;
 * **infrastructure**: Componentes de mais baixo nível, por exemplo, minha classe de conexão com o banco de dados e o MqttService, que gerencia todo o fluxo do paho mqtt client e distribuo essas funcionalidades para o resto do sistema;
