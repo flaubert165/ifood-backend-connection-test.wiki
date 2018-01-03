@@ -128,3 +128,5 @@
 ## CONSIDERAÇÕES GERAIS
 
 * Também o que gostaria de ter feito, mas por falta de tempo não consegui, seria publicar minhas APIs no AWS da Amazon, utilizando EC2 para o backend, S3 para o front, IoT para o broker MQTT e RDS para meu banco de dados e com isso facilitar a distribuição e teste de vocês.
+
+* Ressalva: Para melhorar ainda mais a perfomance das minhas APIs, pensei unir o [gRPC](https://grpc.io/docs/quickstart/java.html) ao Play!,mas preferi não adicionar para não comprometer o tempo.
