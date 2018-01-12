@@ -2,7 +2,7 @@
 
 LINK PARA A APLICAÇÃO NO AMAZON AWS:
 
-[http://ec2-52-14-243-141.us-east-2.compute.amazonaws.com:9000/ui/](http://ec2-52-14-243-141.us-east-2.compute.amazonaws.com:9000/ui/)
+[ec2-52-14-243-141.us-east-2.compute.amazonaws.com:9000/ui](ec2-52-14-243-141.us-east-2.compute.amazonaws.com:9000/ui)
 
 APIS e FRONTEND - AMAZON EC2; (no cenário ideal os arquivos estáticos do front end ficariam no AMAZON S3, apenas simplifiquei)
 BANCO DE DADOS - AMAZON RDS;
