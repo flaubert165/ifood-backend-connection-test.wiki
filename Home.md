@@ -90,7 +90,7 @@ PS: ADICIONADO O KEEP ALIVE NO SERVIDOR COM UM OBSERVABLE RXJAVA QUE VERIFICA A 
 
 ### Front-end
 
-1. AngularJS 4
+1. AngularJS 5
 * Justificativa: Escolhi pela fluência que já possuo no framework, reatividade (toda a interface do angular é feita através de Observables), na facilidade e produtividade que o mesmo proporciona.
 
 1. TypeScript
