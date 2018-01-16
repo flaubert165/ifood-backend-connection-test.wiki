@@ -121,6 +121,8 @@ PS: ADICIONADO O KEEP ALIVE NO SERVIDOR COM UM OBSERVABLE RXJAVA QUE VERIFICA A 
 
 **PS: Poderia ter utilizado mais segurança na configuração do broker utilizando usuário e senha, mas fiz da forma mais simples possível. Também poderia ter utilizado em vários outros pontos da aplicação para melhoria de fluxo, mas como foi proposta, fiz tudo da forma mais simples possível.**
 
+PS: ADICIONEI SEGURANÇA ADICIONAL AO CLIENT MQTT VIA ACESSO COM CREDENCIAIS;
+
 1. Paho MQTT Client
 * Justificativa: Cliente mais utilizado no mercado. Possui várias features que facilitam bastante o trabalho.
 
