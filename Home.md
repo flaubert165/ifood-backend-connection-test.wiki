@@ -84,7 +84,7 @@ PS: ADICIONADO O KEEP ALIVE NO SERVIDOR COM UM OBSERVABLE RXJAVA QUE VERIFICA A 
 * Justificativa: Mesmo percebendo agora que NÃO utilizei o Apache Ignite, a escolha pelo ORM MyBatis foi proposital, pois ele de seus mapeamentos serem SUPER simples de fazer, existe um projeto de integração com o Apache Ignite que é o [MyBatis Ignite](http://www.mybatis.org/ignite-cache/index.html), vou tentar utilizá-la depois;
 
 1. MySQL
-* Justificativa: Pela interoperabilidade com o MyBatis e pelo simples fato de já ter instalado na minha máquina, gostaria de utilizar um banco NoSQL nesse case, porém o tempo apertou.
+* Justificativa: Pela interoperabilidade com o MyBatis e pelo simples fato de já ter instalado na minha máquina, gostaria de utilizar um banco NoSQL (MongoDB ou o próprio DynamoDB da Amazon) nesse case, porém o tempo apertou.
 
 **OBS: Para o banco de dados, disponibilizei o script do schema e tabelas em: [flaubert165/ifood-backend-connection-test/tree/master/database](https://github.com/flaubert165/ifood-backend-connection-test/tree/master/database).**
 
